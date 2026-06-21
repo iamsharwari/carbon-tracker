@@ -1,0 +1,21 @@
+[
+  {
+    "_id": "rzhkdru",
+    "createdAt": "2026-06-11T14:45:35.683Z",
+    "name": "guest",
+    "email": "guest@ecotrack.org",
+    "points": 550,
+    "badges": [
+      "Eco Rookie",
+      "Energy Saver"
+    ],
+    "updatedAt": "2026-06-21T05:24:28.516Z",
+    "joinedChallenges": [
+      "plastic-free-week"
+    ],
+    "completedChallenges": [
+      "no-car-day",
+      "led-switch"
+    ]
+  }
+]

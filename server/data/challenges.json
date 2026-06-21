@@ -1,0 +1,76 @@
+[
+  {
+    "_id": "32wrz9h",
+    "createdAt": "2026-06-11T14:43:48.933Z",
+    "id": "no-car-day",
+    "title": "No Car Day",
+    "description": "Walk, bike, or take public transit today instead of driving a personal vehicle.",
+    "category": "transportation",
+    "points": 100,
+    "days": 1,
+    "enrolledUsers": [],
+    "updatedAt": "2026-06-14T06:43:44.260Z",
+    "completedUsers": [
+      "guest"
+    ]
+  },
+  {
+    "_id": "cf877ir",
+    "createdAt": "2026-06-11T14:43:48.936Z",
+    "id": "plastic-free-week",
+    "title": "Plastic-Free Week",
+    "description": "Avoid buying or using single-use plastics (bottles, bags, straws) for 7 days.",
+    "category": "waste",
+    "points": 300,
+    "days": 7,
+    "enrolledUsers": [
+      "guest"
+    ],
+    "updatedAt": "2026-06-14T06:43:55.523Z"
+  },
+  {
+    "_id": "6qxnzco",
+    "createdAt": "2026-06-11T14:43:48.938Z",
+    "id": "led-switch",
+    "title": "LED Bulbs Switch",
+    "description": "Replace at least 3 incandescent bulbs in your home with energy-efficient LED bulbs.",
+    "category": "electricity",
+    "points": 150,
+    "days": 1,
+    "enrolledUsers": [],
+    "completedUsers": [
+      "guest"
+    ],
+    "updatedAt": "2026-06-14T06:44:36.152Z"
+  },
+  {
+    "_id": "9bdlvfw",
+    "createdAt": "2026-06-11T14:43:48.940Z",
+    "id": "save-electricity",
+    "title": "Save Electricity Challenge",
+    "description": "Unplug idle electronics, turn off unused lights, and reduce AC usage for 24 hours.",
+    "category": "electricity",
+    "points": 100,
+    "days": 1
+  },
+  {
+    "_id": "nus8nvb",
+    "createdAt": "2026-06-11T14:43:48.941Z",
+    "id": "vegetarian-day",
+    "title": "Meat-Free Day",
+    "description": "Eat only vegetarian or vegan meals today to reduce food production emissions.",
+    "category": "food",
+    "points": 100,
+    "days": 1
+  },
+  {
+    "_id": "wc5lhni",
+    "createdAt": "2026-06-11T14:43:48.943Z",
+    "id": "zero-waste-day",
+    "title": "Zero Waste Day",
+    "description": "Compost organic waste, recycle everything else, and produce zero landfill waste today.",
+    "category": "waste",
+    "points": 150,
+    "days": 1
+  }
+]

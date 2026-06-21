@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "fhxbkmd",
+    "createdAt": "2026-06-11T15:14:34.696Z",
+    "userId": "guest",
+    "targetReduction": 10,
+    "category": "transportation",
+    "startDate": "2026-06-11",
+    "endDate": "2026-06-18",
+    "startValue": 10,
+    "targetValue": 9,
+    "currentValue": 22.4,
+    "status": "completed",
+    "updatedAt": "2026-06-21T05:24:28.511Z"
+  }
+]

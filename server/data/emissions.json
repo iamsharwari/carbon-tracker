@@ -1,0 +1,55 @@
+[
+  {
+    "_id": "iy662sk",
+    "createdAt": "2026-06-11T14:47:01.731Z",
+    "userId": "guest",
+    "date": "2026-06-11",
+    "transportation": {
+      "car": 60,
+      "bike": 15,
+      "bus": 6,
+      "train": 0,
+      "flights": 7
+    },
+    "electricity": 499.9,
+    "food": "meat-heavy",
+    "water": 0,
+    "waste": 0,
+    "recycled": false,
+    "totalEmissions": 241.78,
+    "breakdown": {
+      "transportation": 13.53,
+      "electricity": 224.95,
+      "food": 3.3,
+      "water": 0,
+      "waste": 0
+    },
+    "updatedAt": "2026-06-11T15:12:37.890Z"
+  },
+  {
+    "_id": "9pkcpny",
+    "createdAt": "2026-06-14T06:40:12.860Z",
+    "userId": "guest",
+    "date": "2026-06-14",
+    "transportation": {
+      "car": 10,
+      "bike": 0,
+      "bus": 0,
+      "train": 0,
+      "flights": 0
+    },
+    "electricity": 10,
+    "food": "vegan",
+    "water": 0,
+    "waste": 0,
+    "recycled": false,
+    "totalEmissions": 8,
+    "breakdown": {
+      "transportation": 2,
+      "electricity": 4.5,
+      "food": 1.5,
+      "water": 0,
+      "waste": 0
+    }
+  }
+]
